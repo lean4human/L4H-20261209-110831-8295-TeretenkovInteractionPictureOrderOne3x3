@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All projection ranks from zero through three remain possible within this fixed dimension.",
+      "clause": "matrix-domain",
+      "conclusion": "The claim asks for an expansion for every admissible triple on this fixed Banach space.",
+      "definitions": "A linear map on the fixed coordinate space ℂ³ is represented by a matrix with both indices in Fin 3.",
+      "dependencies": "The matrix carrier and scalar field come from Mathlib. Finite dimensionality gives bounded linear operators on the whole space.",
+      "hypotheses": "The dimension and n = 1 fix the specialization. The predicate teretenkovHyp supplies the admissibility conditions for the triple.",
+      "nonvacuity": "The domain includes a rank-two projection P, a diagonal generator D and a nonzero nilpotent perturbation L that meet the assumptions.",
+      "quantifiers": "The outer universal quantifier ranges independently over three complex matrices P, D and L.",
+      "scope_and_credit": "The general Banach-space question is Teretenkov’s. The choice of dimension three and order one is the scope of the frozen instance.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At s = 0 the semigroup equals the identity with derivative D + λL. Matrix generation holds in particular at λ = 0 and throughout the source's positive interval.",
+      "clause": "projection-and-generators",
+      "conclusion": "The free exponential commutes with P for every real time, so it preserves both summands and has inverse e⁻ˢᴰ as used in the estimate.",
+      "definitions": "Idempotence gives the direct sum of the image and kernel of P. Commutation with D is equivalent to D preserving these two summands.",
+      "dependencies": "Matrix multiplication represents composition, and the norm-convergent exponential series gives the strongly continuous evolution for bounded matrices.",
+      "hypotheses": "The three matrix identities encode the source's projection, invariant summands and PLP = 0. Invariance under the free semigroup also implies DP = PD by differentiation at zero.",
+      "nonvacuity": "For P = diag(1,0,1), D = diag(−3,−2,−1) and L = E₁₂ + E₂₃, all three displayed identities hold.",
+      "quantifiers": "For each admissible triple the bounded matrix D + λL generates an exponential semigroup for all real λ and all s ≥ 0.",
+      "scope_and_credit": "Problem 29 supplies these structural assumptions. The exponential group and matrix commutation express them in the frozen finite-dimensional setting.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At s = 0 the definition returns L. On negative s the same formula is defined by the exponential group.",
+      "clause": "interaction-picture-coupling",
+      "conclusion": "The definition gives the interaction-picture matrix that appears at each integration variable in teretenkovHyp.",
+      "definitions": "The exponential of −sD is the inverse of the free exponential, so the product has the source's order of inverse, perturbation and free evolution.",
+      "dependencies": "Mathlib supplies NormedSpace.exp, matrix multiplication and the complex scalar action induced by real time.",
+      "hypotheses": "The matrix free group supplies all inverse and negative-time values required to interpret the source's formula.",
+      "nonvacuity": "The explicit diagonal and triangular example gives Lₛ = eˢL with L nonzero, even though the projection of Lₛ vanishes.",
+      "quantifiers": "The coupling is defined at every real s, including the negative times used in the past integrals.",
+      "scope_and_credit": "The conjugation is from Teretenkov's Problem 29 with the free generator named D in the matrix specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The hypothesis includes t = 0. Adding or removing the finite endpoint leaves its Lebesgue integral unchanged.",
+      "clause": "first-past-integral",
+      "conclusion": "Bochner integrability requires integrability of the norm of the integrand and yields a finite matrix-valued first integral.",
+      "definitions": "The projected integrand is P Lₛ P. IntegrableOn uses Lebesgue measure restricted to the closed left half-line Iic t.",
+      "dependencies": "The entrywise supremum norm is equivalent to any other fixed norm on this finite-dimensional matrix space for Bochner integrability.",
+      "hypotheses": "This encodes the k = 1 member of the finite past integrals using the Bochner interpretation specified in the frozen manuscript.",
+      "nonvacuity": "Since P commutes with eˢᴰ and PLP = 0, the first projected integrand is identically zero and is integrable on every such half-line.",
+      "quantifiers": "The first integrability condition holds at each nonnegative real upper endpoint t, matching the range in the paper.",
+      "scope_and_credit": "The source displays the general family of past integrals. The frozen text explicitly adopts Bochner integrability for this member.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For any real s₁ there is a nonnegative t with s₁ ≤ t. At t = 0 the outer condition covers the entire past up through zero.",
+      "clause": "second-past-integral",
+      "conclusion": "These two predicates give the finite second past integral at each required outer endpoint, with the order of matrix factors preserved.",
+      "definitions": "The integrand is the ordered product P Lₛ₁ Lₛ₂ P. Lean first integrates over s₂ ≤ s₁, then tests integrability in s₁.",
+      "dependencies": "The nested integrals use restricted Lebesgue measures and Bochner integration into the finite-dimensional matrix space.",
+      "hypotheses": "The k = 2 condition uses iterated Bochner integrability. The explicit inner premise ensures the inner integral is taken on integrable functions.",
+      "nonvacuity": "In the counterexample the integrand is e^(s₁+s₂) E₁₃ and the inner integral is e^(2s₁) E₁₃, so both levels are integrable on their stated half-lines.",
+      "quantifiers": "The inner upper endpoint s₁ ranges over all real numbers. For each outer endpoint t ≥ 0 the outer variable ranges over s₁ ≤ t.",
+      "scope_and_credit": "The k = 2 member of the source's family is the last member at n = 1. The entrywise finite-dimensional Bochner reading is specified in the frozen manuscript.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty family gives zero polynomials. Constant terms are allowed. The ambient exponential acts as the identity on the kernel, where R vanishes.",
+      "clause": "polynomials-on-projected-space",
+      "conclusion": "The two finite coefficient families represent the preparation and the generator on the image of P. Padding by zero accommodates unequal degrees.",
+      "definitions": "A linear map on the image of P extends by zero on the kernel. This identifies its coefficient matrices precisely with A satisfying PAP = A.",
+      "dependencies": "Finite sums of scalar powers evaluate the polynomials, and the bounded generator on the finite-dimensional image determines its exponential semigroup.",
+      "hypotheses": "No rank or orthogonality of P is needed for this identification because idempotence gives the direct-sum decomposition.",
+      "nonvacuity": "There are many supported candidate polynomials, such as constant R = P and G = 0. With L = 0 these give the exact projected evolution.",
+      "quantifiers": "The degree bound m and both coefficient families are chosen for the triple before the universal time and small-coupling quantifiers.",
+      "scope_and_credit": "Teretenkov requests a preparation and a polynomial generator on PB. The frozen coefficient-support identities express that range restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The estimate excludes λ = 0 and t = 0. A finite positive λ upper bound in the source is respected by shrinking δ within that interval.",
+      "clause": "fixed-time-order-four-estimate",
+      "conclusion": "The nonnegative constant times λ⁴ is precisely an eventual right-hand norm bound for the source exponent 2n + 2 at n = 1.",
+      "definitions": "At s = t/λ² the left product is P e⁻ˢᴰ eˢ⁽ᴰ⁺λᴸ⁾ P. The approximant multiplies e^(tG(λ)) on the right by R(λ).",
+      "dependencies": "The matrix exponential and the elementwise supremum norm give the finite-dimensional estimate. Equivalence with the operator norm changes only the constant C.",
+      "hypotheses": "The estimate follows the hypotheses on the triple and the common choice of supported polynomials, which are made before t.",
+      "nonvacuity": "Every δ > 0 admits positive λ below it. The upstream example contradicts the bound at the permitted fixed time t = 1.",
+      "quantifiers": "Each positive t has its own constants C and δ. For that t the inequality is required for every real 0 < λ < δ.",
+      "scope_and_credit": "The first question and its fixed-time clarification prescribe this estimate. TrureTuring supplies the counterexample, and the subsequent question about sufficient restrictions has its own scope.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b268ca2f85ca89efc68b1e6308dfbeaa630cff00863598fa923a193cc75381a6",
+  "repository": "lean4human/L4H-20261209-110831-8295-TeretenkovInteractionPictureOrderOne3x3",
+  "reviewer_operation": "site-review-smzYpqe68l5iBH903OF89IhwyfnMyowVuureUHcdEA0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked §7, p. 21 of the fixed arXiv v2 PDF directly, from the first sentence of Problem 29 through its fixed-time clarification. The three matrix identities account for projection, free invariance and PLP = 0, while bounded matrix generators supply the semigroup and its free inverse. At n = 1 the first and second iterated integrals give exactly the two required orders under the frozen manuscript's explicit Bochner interpretation. The source says the integrals are finite and leaves the integration convention implicit. Both polynomial families are chosen once on PB, represented by zero extensions, and the error quantifiers permit C and δ to depend on t. The matrix norm is equivalent to the norm of the corresponding bounded operator, leaving the order of the estimate unchanged. The displayed proposition poses the affirmative assertion. The fixed TrureTuring result supplies a disproof of that assertion. The subsequent question on sufficient additional restrictions is separately located in the paper and asks for a different conclusion.",
+  "source_digest": "a6cf010446328c603f8ad6e945e1597a745c39b47116836bb7f098d2dd1bc234",
+  "target_id": "proposition"
+}
