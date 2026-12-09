@@ -24,6 +24,30 @@
           "value": "该问题探问，过去相互作用积分的有限性是否足以控制耦合参数平方倒数时间尺度上的投影演化。n = 1 是涉及二重相互作用积分的首个情形。"
         }
       },
+      "review": {
+        "boundary_cases": "Past integrability includes upper endpoint zero and arbitrary real inner endpoints. The estimate is at t > 0 and 0 < λ < δ. Zero polynomials and all ranks of P are allowed.",
+        "correspondence": {
+          "conclusion": "One preparation polynomial and one generator polynomial with supported coefficients yield an O(λ⁴) error as λ tends to zero from above at every fixed positive time.",
+          "correspondence": "In dimension three commutation with P expresses invariance of its two summands. The bounded generators give matrix exponentials, and PAP = A realizes operators on PB. The two outer integrals use the required nonnegative endpoints.",
+          "definitions": "Use the matrix exponential for the free and perturbed semigroups, conjugate the perturbation by the inverse free group, and identify operators on PB with their extensions by zero on ker P.",
+          "hypotheses": "P is idempotent and commutes with D, PLP vanishes, and the first and iterated second past integrals satisfy the stated Bochner integrability requirements.",
+          "reviewer": "site-review-smzYpqe68l5iBH903OF89IhwyfnMyowVuureUHcdEA0",
+          "scope": "The registered question covers the complex 3×3 matrix case at n = 1. The final question on additional sufficient hypotheses is a separate question in the same source paragraph.",
+          "source_statement": "A. E. Teretenkov, arXiv:2410.00416v2, §7, p. 21, Problem 29, from its opening assumptions through the clarification for each fixed t > 0. The frozen statement specializes to B = ℂ³ and n = 1 with Bochner past integrals."
+        },
+        "dependencies": "The target uses Mathlib matrix exponentials and Bochner integrals. Its semantic correspondence uses bounded finite-dimensional generators and equivalence of fixed finite-dimensional norms. The candidate proof invokes the pinned TrureTuring refutation.",
+        "domains": "P, D and L are complex 3×3 matrices. Time and the coupling are real. The Bochner integrals use Lebesgue measure, and the coefficient families are finite.",
+        "evidence": {
+          "audit_sha256": "692caa40156210ac0e6ad626f4c475f9250f3cebb996aae1bca9dd5bf5f4ea03",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b268ca2f85ca89efc68b1e6308dfbeaa630cff00863598fa923a193cc75381a6"
+        },
+        "nonvacuity": "The explicit rank-two example has PLₛP = 0 and the second inner integral e^(2s₁) E₁₃ for every real s₁. Its admissibility makes the universal implication substantive.",
+        "preparer": "site-publication-076919181d339cd1c09e10e1310ef3ec3fbba1d7",
+        "reviewer": "site-review-smzYpqe68l5iBH903OF89IhwyfnMyowVuureUHcdEA0",
+        "source_sha256": "a6cf010446328c603f8ad6e945e1597a745c39b47116836bb7f098d2dd1bc234",
+        "target_digest": "8a70ac4a76d8b27dc014e215a229f3719518f207bbc3b55b49012e5e059a5109"
+      },
       "source": {
         "authors": [
           "A. E. Teretenkov"
@@ -34,7 +58,7 @@
         "revision": "076919181d339cd1c09e10e1310ef3ec3fbba1d7",
         "sha256": "a6cf010446328c603f8ad6e945e1597a745c39b47116836bb7f098d2dd1bc234"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8a70ac4a76d8b27dc014e215a229f3719518f207bbc3b55b49012e5e059a5109"
     }
   }
