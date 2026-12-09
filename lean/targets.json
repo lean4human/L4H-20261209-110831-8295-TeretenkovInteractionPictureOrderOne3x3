@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-110831-8295-TeretenkovInteractionPictureOrderOne3x3",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Under the stated assumptions, do there always exist matrix polynomials $R(\\lambda)$ and $G(\\lambda)$ whose coefficients satisfy $PAP=A$ for each coefficient $A$, such that for every fixed $t>0$,\n$$\nP e^{-(t/\\lambda^2)D} e^{(t/\\lambda^2)(D+\\lambda L)}P\n= e^{tG(\\lambda)} R(\\lambda)+O(\\lambda^4)\n\\qquad (\\lambda\\to0^+)?\n$$\nThe coefficients of both polynomials are fixed for a given $(P,D,L)$ and work at every $t>0$. They represent the preparation operator and the generator of the approximating semigroup on $P\\mathbb C^3$. The error bound means that for each $t>0$ there are $C\\ge0$ and $\\delta>0$ for which the norm of the difference is at most $C\\lambda^4$ whenever $0<\\lambda<\\delta$.",
+          "title": "Teretenkov’s Interaction-Picture Asymptotics Question for Complex 3×3 Matrices at Order One",
+          "value": "The question tests whether finiteness of past interaction integrals controls the projected evolution at times growing like the inverse square of the coupling. Order one tests the first case involving a two-interaction integral."
+        },
+        "zh": {
+          "statement": "在所列假设下，是否总存在两个矩阵多项式 $R(\\lambda)$ 和 $G(\\lambda)$，其每个系数 $A$ 都满足 $PAP=A$，使得对每个固定的 $t>0$，\n$$\nP e^{-(t/\\lambda^2)D} e^{(t/\\lambda^2)(D+\\lambda L)}P\n= e^{tG(\\lambda)} R(\\lambda)+O(\\lambda^4)\n\\qquad (\\lambda\\to0^+)?\n$$\n给定 $(P,D,L)$ 后，两个多项式的系数固定，对所有 $t>0$ 通用。它们分别表示 $P\\mathbb C^3$ 上的制备算子与近似半群的生成元。误差界是指对每个 $t>0$，存在 $C\\ge0$ 和 $\\delta>0$，使得当 $0<\\lambda<\\delta$ 时，两项之差的范数至多为 $C\\lambda^4$。",
+          "title": "Teretenkov 的相互作用绘景渐近问题（复三阶矩阵，n = 1）",
+          "value": "该问题探问，过去相互作用积分的有限性是否足以控制耦合参数平方倒数时间尺度上的投影演化。n = 1 是涉及二重相互作用积分的首个情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "A. E. Teretenkov"
+        ],
+        "locator": "arXiv:2410.00416v2, §7, p. 21, Problem 29 (A. E. Teretenkov), the first question from the hypotheses through the sentence specifying the estimate at each fixed t > 0. Use n = 1 and B = ℂ³, with Bochner integrability for k = 1 and k = 2.",
+        "path": "README.md",
+        "prior_credit": "A. E. Teretenkov posed Problem 29. Madou, Remizov and Vafadar edited the collection. Its relevance paragraph points to Davies’s weak-coupling results as motivation. TrureTuring gives a complex 3×3 counterexample at n = 1 to the first question.",
+        "revision": "076919181d339cd1c09e10e1310ef3ec3fbba1d7",
+        "sha256": "a6cf010446328c603f8ad6e945e1597a745c39b47116836bb7f098d2dd1bc234"
+      },
+      "state": "preparing",
+      "target_digest": "8a70ac4a76d8b27dc014e215a229f3719518f207bbc3b55b49012e5e059a5109"
+    }
+  }
 }
